@@ -1,0 +1,128 @@
+.nav_bar{
+    background-color: rgba(0, 0, 0, .55) !important;
+    box-shadow: 1px 1px 3px rgba(255, 255, 255, .54);
+    z-index: 999;
+}
+.slogan{
+    font-size: 0.8rem;
+    font-weight: bolder;
+    font-family: serif;
+}
+.nav_bar .nav-link{
+    border-bottom: 1px solid transparent;
+    font-size: 1.1rem;
+    transition: padding-bottom .4s ease-in-out, border-color .3s ease;
+}
+.nav_bar .nav-link:hover{
+    padding-bottom: 20px;
+    border-bottom-color: #069f2f;
+}
+.btn-explore{
+    color: #fff;
+    background-color: #058026;
+    transition: .5s;
+}
+.btn-explore:hover{
+    color: #fff;
+    background-color: #069f2f;
+}
+.inscrire{
+    color: #069f2f;
+    border-color: #069f2f;
+    transition: .5s;
+}
+.inscrire:hover{
+    color: #fff;
+    background-color: #069f2f;
+}
+
+
+.banner, .contact{
+    background: linear-gradient(rgba(0, 0, 0, .05), rgba(0, 0, 0, .5)), url('../images/univ_fs.jpg') center center fixed no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+.contact{
+    background: linear-gradient(rgba(0, 0, 0, .05), rgba(0, 0, 0, .5)), url('../images/banner-2.jpg') center center fixed no-repeat;
+    height: 70vh;
+}
+.banner .banner-h1{
+    font-size: 48px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.debouches{
+    background: linear-gradient(rgba(0, 0, 0, .05), rgba(0, 0, 0, .5)), url('../images/banner-2.jpg') center center fixed no-repeat;
+    background-size: cover;
+    height: 1200px;
+    
+}
+
+
+.footer{
+    background-color: var(--dark-color);
+    color: var(--white);
+    padding: 20px 30px;
+}
+.footer-grid{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+.footer-grid h3{
+    font-size: 1.8rem;
+    color: var(--white);
+    width: 300px;
+    margin-bottom: 20px;
+}
+.social-icons{
+    display: flex;
+    gap: 15px;
+}
+.social-icons a{
+    color: var(--white);
+    font-size: 1.2rem;
+    transition: color 0.3s linear;
+}
+.social-icons a:hover{
+    color: var(--primary-color);
+}
+.footer-links h4{
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--white);
+}
+.footer-links ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    margin: 0;
+}
+.footer-links ul li{
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+.footer-links i{
+    font-size: 1.5rem;
+}
+.footer-links ul li a{
+    color: var(--white);
+    text-decoration: none;
+    transition: color 0.3s linear;
+}
+.footer-links ul li a:hover{
+    color: var(--primary-color);
+}
+.footer-img .footerImg-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 10px;
+}
+.footerImg-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
